@@ -9,7 +9,7 @@ public class Passenger {
         this.name = name;
         this.planned = planned;
         this.ticket = ticket;
-        visited = 0;
+        this.visited = 0;
     }
 
 }

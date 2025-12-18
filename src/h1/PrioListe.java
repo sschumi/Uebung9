@@ -2,17 +2,17 @@ package h1;
 import java.util.ArrayList;
 
 public class PrioListe {
-    ArrayList<Patient> myList = new ArrayList<> ();
+    public ArrayList<Patient> myList = new ArrayList<> ();
 
     public void addPatient(Patient p){
         if (myList.isEmpty()){
             myList.add(p);
         } else {
-            for (int i = 0; i < myList.size(); i++) {
-                if (myList.get(i).prio > p.prio) {
-                    myList.add(i, p);
+                int i = 0;
+                while(i < myList.size() && myList.get(i).prio < p.prio){
+                    i++;
                 }
-            }
+                myList.add(i, p);
         }
     }
 
